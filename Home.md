@@ -1,0 +1,1 @@
+[Class diagram of the Tic-Tac-Toe game](https://www.plantuml.com/plantuml/svg/NL2x3eCW5DtlLzmuzH4T-W76z3KxEBGn3eWaag0Oe6bCqtyl2cgLZVFYS33HXYZpQWG0K46qnepJZD1CiW-WFSTEa7wtX-_4f_REb2TfJHJglYcbcDMKfPnHvZpUT9P4LTupidcH5rWEgFSftffHPNqZmlM52N5hEjClq9stNDViJtHLvBsgDwGFBnrj87PISyDb-zW2JzYqjm7kPnY6iUix0L4KkrYOjy73ebg3mIdm4y58enoKpWwGiBQoO_y0)Class diagram of the Tic-Tac-Toe
